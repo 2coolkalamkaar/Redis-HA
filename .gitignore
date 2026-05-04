@@ -1,0 +1,9 @@
+# Redis data directories (binary AOF/RDB files)
+master-data/
+slave-data/
+slave-2-data/
+master/data/
+slave/data/
+
+# Sentinel rewrites its config at runtime — track the originals only
+# These get rewritten by Sentinel with runtime state
